@@ -1,0 +1,5 @@
+What is the capital of the Philippines?,Manila,Quezon,Baguio,Cavite,A
+Who wrote 'El Filibusterismo'?,Juan Luna,Jose Rizal,Antonio Luna,Apolinario Mabini,B
+Which of the following countries colonized Philippines?,Portugal,England,Japan,France,C
+Which of the following is used to remove nail polish,Ascorbic acid,Muriatic acid,Varnish,Acetone,D
+What are the first names of Harry Potter's parents?,Mark and Amanda,Paul and Olivia,James and Lily,Robert and Ana,C

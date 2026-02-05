@@ -1,0 +1,6 @@
+Gab,50000
+Chloe,0
+HAHA,300000
+Hello,2000000
+Hahaha,0
+HEHEHE,200000
